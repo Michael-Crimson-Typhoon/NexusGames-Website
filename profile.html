@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Nexus Games</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Nexus Games Logo">
+                <h1>NEXUS<span>GAMES</span></h1>
+            </div>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="#">Trailers</a></li>
+                    <li><a href="profile.html" class="active">Profile</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search games...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="user-avatar">NG</div>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Profile Section -->
+    <section class="section profile-page">
+        <div class="container">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <div class="avatar">NG</div>
+                </div>
+                <div class="profile-info">
+                    <h2>Nexus Gamer</h2>
+                    <p>Member since January 2022</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span>12</span>
+                            <span>Reviews</span>
+                        </div>
+                        <div class="stat">
+                            <span>24</span>
+                            <span>Wishlist</span>
+                        </div>
+                        <div class="stat">
+                            <span>4.7</span>
+                            <span>Avg Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="profile-content">
+                <div class="profile-tabs">
+                    <button class="tab-btn active">Wishlist</button>
+                    <button class="tab-btn">My Reviews</button>
+                    <button class="tab-btn">Settings</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="wishlist-grid">
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/game1.jpg" alt="Cyberpunk 2077">
+                                <div class="game-overlay">
+                                    <button class="remove-wishlist"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                            <div class="game-info">
+                                <h3>Cyberpunk 2077</h3>
+                                <div class="game-meta">
+                                    <span class="genre">RPG</span>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.2</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/game2.jpg" alt="Elden Ring">
+                                <div class="game-overlay">
+                                    <button class="remove-wishlist"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                            <div class="game-info">
+                                <h3>Elden Ring</h3>
+                                <div class="game-meta">
+                                    <span class="genre">Action RPG</span>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/game3.jpg" alt="God of War Ragnarök">
+                                <div class="game-overlay">
+                                    <button class="remove-wishlist"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                            <div class="game-info">
+                                <h3>God of War Ragnarök</h3>
+                                <div class="game-meta">
+                                    <span class="genre">Action</span>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.7</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="game-card">
+                            <div class="game-image">
+                                <img src="images/game4.jpg" alt="Starfield">
+                                <div class="game-overlay">
+                                    <button class="remove-wishlist"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                            <div class="game-info">
+                                <h3>Starfield</h3>
+                                <div class="game-meta">
+                                    <span class="genre">RPG</span>
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.0</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Nexus Games</h3>
+                    <p>Your premier destination for game trailers, reviews, and industry news.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitch"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="#">Trailers</a></li>
+                        <li><a href="profile.html">Profile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Platforms</h3>
+                    <ul>
+                        <li><a href="#">PC</a></li>
+                        <li><a href="#">PlayStation 5</a></li>
+                        <li><a href="#">Xbox Series X|S</a></li>
+                        <li><a href="#">Nintendo Switch</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Nexus Games. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
